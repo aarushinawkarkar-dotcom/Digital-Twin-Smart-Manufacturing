@@ -21,6 +21,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.append(str(BASE_DIR))
 
 from auth import register_company, login_company
+from database import create_tables
 
 from machine_manager import (
     add_machine,
@@ -181,6 +182,8 @@ st.set_page_config(
     layout="wide"
 )
 
+#---------------- INITIALIZE DATABASE ----------------#
+create_tables()
 
 # ---------------- LOAD CSS ----------------
 
