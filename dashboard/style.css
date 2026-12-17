@@ -1,0 +1,340 @@
+/* MAIN BACKGROUND */
+.stApp {
+    background-color: #0b1120;
+    color: #f8fafc;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+
+/* GENERAL TEXT */
+p, label {
+    color: #dbeafe;
+}
+
+/* SIDEBAR */
+[data-testid="stSidebar"] {
+    background-color: #111c30;
+    border-right: 1px solid #334155;
+}
+
+/* METRIC CARDS */
+[data-testid="stMetric"] {
+    background-color: #eaf2ff;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #bfdbfe;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* METRIC LABELS */
+[data-testid="stMetricLabel"] p {
+    color: #334155 !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+}
+
+/* METRIC VALUES */
+[data-testid="stMetricValue"] {
+    color: #102a56 !important;
+    font-size: 32px !important;
+    font-weight: 800 !important;
+}
+
+/* METRIC DELTA */
+[data-testid="stMetricDelta"] {
+    color: #166534 !important;
+}
+
+/* BUTTONS */
+.stButton > button {
+    background-color: #2563eb;
+    color: white !important;
+    border-radius: 9px;
+    border: none;
+    padding: 11px 20px;
+    font-weight: 700;
+}
+
+.stButton > button:hover {
+    background-color: #1d4ed8;
+    border: 1px solid #93c5fd;
+}
+
+/* INPUT FIELDS */
+.stTextInput input,
+.stNumberInput input,
+.stTextArea textarea {
+    background-color: #172943;
+    color: white !important;
+    border: 1px solid #64748b;
+    border-radius: 8px;
+}
+
+/* SELECT BOX */
+.stSelectbox div[data-baseweb="select"] {
+    background-color: #172943;
+}
+
+/* DATA TABLE */
+[data-testid="stDataFrame"] {
+    border: 1px solid #334155;
+    border-radius: 10px;
+}
+
+/* ALERT BOXES */
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* DIVIDERS */
+hr {
+    border-color: #334155;
+}
+
+/* MAIN CONTENT SPACING */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* CONSISTENT FORM DESIGN */
+
+/* Text input fields */
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input {
+    background-color: #172943 !important;
+    color: #ffffff !important;
+    border: 1px solid #405574 !important;
+    border-radius: 9px !important;
+}
+
+/* Dropdown boxes */
+.stSelectbox div[data-baseweb="select"] {
+    background-color: #172943 !important;
+    border: 1px solid #405574 !important;
+    border-radius: 9px !important;
+}
+
+/* Dropdown selected text */
+.stSelectbox div[data-baseweb="select"] * {
+    color: #ffffff !important;
+}
+
+/* Dropdown menu */
+[data-baseweb="popover"],
+[data-baseweb="menu"] {
+    background-color: #172943 !important;
+}
+
+[role="option"] {
+    background-color: #172943 !important;
+    color: #ffffff !important;
+}
+
+/* All buttons, including form submit buttons */
+.stButton > button,
+[data-testid="stFormSubmitButton"] button,
+.stDownloadButton > button {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 9px !important;
+    font-weight: 600 !important;
+    padding: 10px 20px !important;
+}
+
+/* Button hover */
+.stButton > button:hover,
+[data-testid="stFormSubmitButton"] button:hover,
+.stDownloadButton > button:hover {
+    background-color: #1d4ed8 !important;
+    color: #ffffff !important;
+    border: 1px solid #60a5fa !important;
+}
+
+/* Form labels */
+.stTextInput label,
+.stTextArea label,
+.stSelectbox label,
+.stNumberInput label {
+    color: #f8fafc !important;
+    font-weight: 600 !important;
+}
+/* FIX ALL STREAMLIT SELECTBOXES */
+
+/* Dropdown main box */
+.stSelectbox [data-baseweb="select"] > div {
+    background-color: #172943 !important;
+    border: 1px solid #405574 !important;
+    border-radius: 9px !important;
+}
+
+/* Selected dropdown text */
+.stSelectbox [data-baseweb="select"] span {
+    color: #ffffff !important;
+}
+
+/* Dropdown arrow */
+.stSelectbox [data-baseweb="select"] svg {
+    fill: #ffffff !important;
+    color: #ffffff !important;
+}
+
+/* Dropdown menu */
+[data-baseweb="popover"] {
+    background-color: #172943 !important;
+}
+
+[data-baseweb="popover"] li {
+    background-color: #172943 !important;
+    color: #ffffff !important;
+}
+
+/* Dropdown option hover */
+[data-baseweb="popover"] li:hover {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+}
+
+/* Fix the white space above the dashboard */
+
+header[data-testid="stHeader"] {
+    background-color: #0b1220 !important;
+}
+
+[data-testid="stToolbar"] {
+    background-color: transparent !important;
+}
+
+/* =====================================
+   DATASET UPLOADER - VISIBILITY FIX
+===================================== */
+
+/* Upload dropzone */
+[data-testid="stFileUploader"] section {
+    background-color: #172b45 !important;
+    border: 1px dashed #6b8bb8 !important;
+    border-radius: 10px !important;
+}
+
+/* Upload instructions */
+[data-testid="stFileUploader"] section,
+[data-testid="stFileUploader"] section div,
+[data-testid="stFileUploader"] section small {
+    color: #eaf2ff !important;
+}
+
+/* Browse files button */
+[data-testid="stFileUploader"] section button {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    border: none !important;
+}
+
+/* Uploaded file information */
+[data-testid="stFileUploader"] [data-testid="stFileUploaderFile"] {
+    background-color: #172b45 !important;
+    color: #ffffff !important;
+    border-radius: 8px !important;
+}
+
+/* Uploaded filename */
+[data-testid="stFileUploader"] [data-testid="stFileUploaderFile"] * {
+    color: #eaf2ff !important;
+}
+
+/* Strong visibility fix for uploader instructions */
+
+[data-testid="stFileUploaderDropzone"] {
+    background-color: #172b45 !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stFileUploaderDropzoneInstructions"] {
+    opacity: 1 !important;
+    color: #ffffff !important;
+}
+
+[data-testid="stFileUploaderDropzoneInstructions"] * {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+/* Browse Files button */
+
+[data-testid="stFileUploaderDropzone"] button {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    opacity: 1 !important;
+    border: none !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button * {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+
+/* PASSWORD FIELD - REMOVE WHITE DIVIDER */
+
+.stTextInput [data-baseweb="input"] {
+    background-color: #172943 !important;
+    border: 1px solid #405574 !important;
+    border-radius: 9px !important;
+    overflow: hidden !important;
+    box-shadow: none !important;
+}
+
+.stTextInput [data-baseweb="input"] input {
+    background-color: #172943 !important;
+    color: #ffffff !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.stTextInput [data-baseweb="input"] button {
+    background-color: #172943 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-left: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    outline: none !important;
+    margin: 0 !important;
+}
+
+.stTextInput [data-baseweb="input"] button:hover {
+    background-color: #2563eb !important;
+}
+
+.stTextInput [data-baseweb="input"] button svg {
+    fill: #ffffff !important;
+    color: #ffffff !important;
+}
+
+/* REGISTRATION WARNINGS ONLY */
+
+.st-key-registration_container [data-testid="stAlert"] {
+    background-color: #3B1F2B !important;
+    border: 1px solid #FB7185 !important;
+    border-left: 5px solid #FB7185 !important;
+    border-radius: 10px !important;
+    padding: 14px !important;
+    box-shadow: 0 4px 12px rgba(251, 113, 133, 0.15) !important;
+}
+
+.st-key-registration_container [data-testid="stAlert"] p {
+    color: #FFFFFF !important;
+    font-weight: 600 !important;
+    font-size: 15px !important;
+}
+
+.st-key-registration_container [data-testid="stAlert"] svg {
+    color: #FB7185 !important;
+    fill: #FB7185 !important;
+}
