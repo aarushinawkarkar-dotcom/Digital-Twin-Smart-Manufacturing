@@ -2,8 +2,10 @@ import sqlite3
 import hashlib
 import os
 import hmac
+from pathlib import Path
 
-DB_NAME = "digital_twin.db"
+BASE_DIR = Path(__file__).resolve().parent
+DB_NAME = str(BASE_DIR / "digital_twin.db")
 
 
 def hash_password(password):
