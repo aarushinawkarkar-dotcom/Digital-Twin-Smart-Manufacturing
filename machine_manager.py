@@ -1,9 +1,9 @@
-
 import sqlite3
 import json
+from pathlib import Path
 
-DB_NAME = "digital_twin.db"
-
+BASE_DIR = Path(__file__).resolve().parent
+DB_NAME = str(BASE_DIR / "digital_twin.db")
 
 def add_machine(company_id, machine_name, machine_type, description):
     conn = sqlite3.connect(DB_NAME)
