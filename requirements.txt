@@ -6,3 +6,5 @@ matplotlib
 seaborn
 plotly
 joblib
+reportlab
+Pillow
